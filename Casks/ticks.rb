@@ -1,6 +1,6 @@
 cask "ticks" do
-  version "1.0.0"
-  sha256 "ed0bdde7f834b94073a13c3c3f7e131b6dbe15430625cc4bb9673deed26535d1"
+  version "1.1.0"
+  sha256 "1ace22963296cd98f1d317a1190822a0392e908da25058e0c35d60cbd3771823"
 
   url "https://github.com/alitorbati/ticks/releases/download/v#{version}/Ticks-#{version}.zip"
   name "Ticks"
