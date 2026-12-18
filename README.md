@@ -3,7 +3,7 @@
 Homebrew casks for my apps.
 
 ```sh
-brew install --cask alitorbati/tap/ticks
+brew install --cask alitorbati/tap/parallel
 ```
 
-- **Ticks**: a menu bar app showing your coworkers' local times. [Source](https://github.com/alitorbati/ticks)
+- **Parallel**: a menu bar app showing the local time for the people you care about. [Website](https://alitorbati.github.io/parallel) · [Source](https://github.com/alitorbati/parallel)
