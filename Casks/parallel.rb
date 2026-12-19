@@ -1,6 +1,6 @@
 cask "parallel" do
-  version "1.2.2"
-  sha256 "3ada28fc6d34b66111016b4fc00aefdb1b46b92f6ce69b11cc8822dec277360c"
+  version "1.2.3"
+  sha256 "48390c12b63b7a674d6ec33b867d9bbeb116d8af0c3cac49b839136fc9745a7e"
 
   url "https://github.com/alitorbati/parallel/releases/download/v#{version}/Parallel-#{version}.dmg"
   name "Parallel"
