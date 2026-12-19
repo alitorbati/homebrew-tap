@@ -1,12 +1,13 @@
 cask "parallel" do
-  version "1.2.0"
-  sha256 "8a26b4f9cc14aa3895b1ca753d7c285df0aff534cf2c7a46a32cd65a4b893bea"
+  version "1.2.1"
+  sha256 "795a18229fa66f75ba2506d57a517ad8b79cd2923cd9fb0c491aa26e315887a4"
 
-  url "https://github.com/alitorbati/parallel/releases/download/v#{version}/Parallel-#{version}.zip"
+  url "https://github.com/alitorbati/parallel/releases/download/v#{version}/Parallel-#{version}.dmg"
   name "Parallel"
   desc "Menu bar app showing the local time for the people you care about"
-  homepage "https://github.com/alitorbati/parallel"
+  homepage "https://alitorbati.github.io/parallel/"
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "Parallel.app"
